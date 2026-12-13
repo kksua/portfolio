@@ -10,7 +10,7 @@ export const experience: ExperienceItem[] = [
   {
     company: "RIVIÈRE YUAN",
     role: "Full-Stack & GenAI Intern",
-    city: "Paris, France",
+    city: "Lyon, France",
     year: "Jun 2025 - Oct 2025",
     points: [
       "Worked directly with clients to understand their needs and translate feedback into digital features.",

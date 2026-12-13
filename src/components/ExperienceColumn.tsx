@@ -24,7 +24,7 @@ export function ExperienceColumn({
             {year}
           </span>
         </div>
-        <div className="text-[0.7rem] font-sans uppercase tracking-[0.18rem] text-muted">
+        <div className="text-[0.7rem] font-sans uppercase tracking-[0.12rem] text-muted">
           {role} | {city}
         </div>
       </div>

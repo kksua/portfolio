@@ -7,8 +7,8 @@ export function Ticker({ text }: TickerProps) {
 
   return (
     <div
-      className="overflow-hidden border-y border-ink bg-paper"
-      aria-label="Opportunity ticker"
+      className="motion-reduce:hidden overflow-hidden border-y border-ink bg-paper"
+      aria-hidden="true"
     >
       <div className="ticker-track flex w-max items-center whitespace-nowrap py-2 text-[0.66rem] font-sans uppercase tracking-[0.22rem] text-ink md:text-[0.72rem]">
         <span className="mr-8">{repeatedText}</span>

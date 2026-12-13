@@ -58,7 +58,7 @@ function App() {
             className={isHeaderCollapsed ? "hidden md:block" : "block"}
           >
             <Header />
-            <Ticker text="SEEKING A 12-MONTH ALTERNANCE IN FRANCE, STARTING IN FEBRUARY 2027" />
+            <Ticker text="SEEKING A 12-MONTH APPRENTICESHIP · OPEN TO SOFTWARE ENGINEERING CDI ROLES & GRADUATE PROGRAMMES" />
             <Navigation />
           </div>
           <div className="flex justify-end border-b border-ink px-4 md:hidden">

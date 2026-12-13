@@ -1,4 +1,5 @@
 import { Mail, ExternalLink } from "lucide-react";
+import { cvUrl } from "../data/links";
 
 const contactLinks = [
   { label: "Email", href: "mailto:supipiamarajeeva@gmail.com", icon: Mail },
@@ -10,7 +11,7 @@ const contactLinks = [
   { label: "GitHub", href: "https://github.com/kksua", icon: ExternalLink },
   {
     label: "View CV",
-    href: "/images/SUPIPI-AMARAJEEVA-Resume%20Alternance.pdf",
+    href: cvUrl,
     icon: ExternalLink,
   },
 ];
